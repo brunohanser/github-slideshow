@@ -1,0 +1,13 @@
+{
+  "name": "github-slideshow",
+  "private": true,
+  "scripts": {
+    "hyperframes": "hyperframes"
+  },
+  "dependencies": {
+    "reveal.js": "3.9.2"
+  },
+  "devDependencies": {
+    "hyperframes": "^0.9.33"
+  }
+}

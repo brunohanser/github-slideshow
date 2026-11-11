@@ -2,3 +2,7 @@ _site/
 .sass-cache/
 .jekyll-metadata
 .bundle
+
+# Dependencies (reveal.js is vendored for GitHub Pages; keep it tracked)
+node_modules/*
+!node_modules/reveal.js/
