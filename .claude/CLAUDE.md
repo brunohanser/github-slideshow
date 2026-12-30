@@ -1,0 +1,26 @@
+# Mémoire du projet
+
+Claude Code lit ce fichier au début de chaque session ouverte sur ce dépôt.
+
+## Le projet
+
+- Ce dépôt contient un agent d'aide à la formation au tir sportif 10 m (carabine et pistolet à air comprimé) : `.claude/agents/formateur-primo-tireurs.md`.
+- Le reste du dépôt est un diaporama d'exercice GitHub, sans lien avec l'agent.
+- GitHub fait le lien entre le téléphone et le PC : ce dépôt est la seule version de référence.
+
+## Façon de travailler
+
+- Répondre en français, avec des mots simples.
+- Pour une séance, une fiche élève ou une erreur de tir, utiliser l'agent `formateur-primo-tireurs`.
+- Les règles de l'agent se modifient dans son propre fichier, pas ici.
+
+## Tenir cette mémoire à jour
+
+- Quand l'utilisateur demande de retenir quelque chose sur ce projet, l'ajouter dans « À retenir », en une ligne datée (AAAA-MM-JJ).
+- Corriger une ligne devenue fausse au lieu d'en ajouter une qui la contredit.
+- Enregistrer le changement sur GitHub, sinon l'autre appareil ne le verra pas.
+- Le dépôt est public : ne jamais écrire ici de nom d'élève, de coordonnées, de mot de passe ni d'autre donnée personnelle.
+
+## À retenir
+
+(rien pour l'instant)
