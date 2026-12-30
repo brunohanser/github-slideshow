@@ -16,8 +16,7 @@ Claude Code lit ce fichier au début de chaque session ouverte sur ce dépôt.
 - **Organisation :** deux groupes en alternance, une semaine sur deux, de septembre à juin, avec les mêmes personnes. Prévoir une progression, et une même séance pour les deux groupes. Le programme est dans la to-do list Notion, dans la tâche sur la préparation des formations.
 - **Déjà travaillé avec les groupes (au 2026-12-30) :** position, placement, lâcher, montée en cible, rester sous le visuel, échauffement et stabilisation. S'en servir comme échauffement, ne pas les reproposer comme thèmes nouveaux.
 - **Disciplines :** carabine et pistolet. Donner les repères des deux dans chaque séance, et séparer les classements des défis.
-
-- **Chaîne YouTube :** le frein principal est de publier régulièrement, pas de trouver des idées. Proposer un rythme léger et tenable, et tirer les vidéos des séances de formation.
+- **Chaîne YouTube :** le frein principal est de publier régulièrement, pas de trouver des idées. Proposer un rythme léger et tenable, et tirer les vidéos des séances de formation. Chaque vidéo a sa fiche dans la to-do list Notion, prête à réaliser : voix off, plans à filmer, titre, description, hashtags, vignette, étapes à cocher.
 
 ## Façon de travailler
 
