@@ -8,6 +8,10 @@ Claude Code lit ce fichier au début de chaque session ouverte sur ce dépôt.
 - Le reste du dépôt est un diaporama d'exercice GitHub, sans lien avec l'agent.
 - GitHub fait le lien entre le téléphone et le PC : ce dépôt est la seule version de référence.
 
+## Objectifs de l'utilisateur
+
+À remplir grâce à l'interview : poser une question à la fois, puis noter ici l'essentiel de la réponse.
+
 ## Façon de travailler
 
 - Répondre en français, avec des mots simples.
@@ -16,6 +20,7 @@ Claude Code lit ce fichier au début de chaque session ouverte sur ce dépôt.
 
 ## Tenir cette mémoire à jour
 
+- Améliorer ce fichier au fil de la conversation, sans attendre qu'on le demande : objectifs, préférences et décisions utiles aux prochaines sessions.
 - Quand l'utilisateur demande de retenir quelque chose sur ce projet, l'ajouter dans « À retenir », en une ligne datée (AAAA-MM-JJ).
 - Corriger une ligne devenue fausse au lieu d'en ajouter une qui la contredit.
 - Enregistrer le changement sur GitHub, sinon l'autre appareil ne le verra pas.
