@@ -17,6 +17,8 @@ Claude Code lit ce fichier au début de chaque session ouverte sur ce dépôt.
 - **Déjà travaillé avec les groupes (au 2026-12-30) :** position, placement, lâcher, montée en cible, rester sous le visuel, échauffement et stabilisation. S'en servir comme échauffement, ne pas les reproposer comme thèmes nouveaux.
 - **Disciplines :** carabine et pistolet. Donner les repères des deux dans chaque séance, et séparer les classements des défis.
 
+- **Chaîne YouTube :** le frein principal est de publier régulièrement, pas de trouver des idées. Proposer un rythme léger et tenable, et tirer les vidéos des séances de formation.
+
 ## Façon de travailler
 
 - Répondre en français, avec des mots simples.
