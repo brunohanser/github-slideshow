@@ -28,4 +28,4 @@ Claude Code lit ce fichier au début de chaque session ouverte sur ce dépôt.
 
 ## À retenir
 
-(rien pour l'instant)
+- 2026-12-30 : les tâches se suivent dans la base Notion privée « To-do list » (colonnes Tâche, Fait, Échéance, Priorité, Catégorie, Application, Notes). Y ajouter les tâches que l'utilisateur dicte.
