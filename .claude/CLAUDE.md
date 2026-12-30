@@ -12,6 +12,8 @@ Claude Code lit ce fichier au début de chaque session ouverte sur ce dépôt.
 
 À remplir grâce à l'interview : poser une question à la fois, puis noter ici l'essentiel de la réponse.
 
+- **Priorité actuelle :** trouver des thèmes et des idées d'animation pour des formations régulières de primo-tireurs. Le besoin est l'inspiration : proposer des séances variées et concrètes, pas seulement de la théorie.
+
 ## Façon de travailler
 
 - Répondre en français, avec des mots simples.
