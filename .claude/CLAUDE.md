@@ -18,6 +18,7 @@ Claude Code lit ce fichier au début de chaque session ouverte sur ce dépôt.
 - **Disciplines :** carabine et pistolet. Donner les repères des deux dans chaque séance, et séparer les classements des défis.
 - **Chaîne YouTube :** le frein principal est de publier régulièrement, pas de trouver des idées. Proposer un rythme léger et tenable, et tirer les vidéos des séances de formation. Chaque vidéo a sa fiche dans la to-do list Notion, prête à réaliser : voix off, plans à filmer, titre, description, hashtags, vignette, étapes à cocher.
 - **Tournage :** l'utilisateur se filme lui-même et ne filme jamais ses élèves. Écrire tous les plans pour une personne seule. Le matériel (caméras, micros, éclairage) n'est pas un frein.
+- **Montage :** Filmora. Donner des consignes simples, à partir d'un même projet modèle réutilisé pour chaque Short, et regrouper le montage par deux.
 
 ## Façon de travailler
 
