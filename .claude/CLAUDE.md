@@ -13,6 +13,7 @@ Claude Code lit ce fichier au début de chaque session ouverte sur ce dépôt.
 À remplir grâce à l'interview : poser une question à la fois, puis noter ici l'essentiel de la réponse.
 
 - **Priorité actuelle :** trouver des thèmes et des idées d'animation pour des formations régulières de primo-tireurs. Le besoin est l'inspiration : proposer des séances variées et concrètes, pas seulement de la théorie.
+- **Organisation :** deux groupes en alternance, une semaine sur deux, de septembre à juin, avec les mêmes personnes. Prévoir une progression, et une même séance pour les deux groupes. Le programme est dans la to-do list Notion, dans la tâche sur la préparation des formations.
 
 ## Façon de travailler
 
